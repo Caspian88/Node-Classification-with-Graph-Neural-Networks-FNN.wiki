@@ -1,0 +1,6 @@
+Introduction
+Many datasets in various machine learning (ML) applications have structural relationships between their entities, which can be represented as graphs. Such application includes social and communication networks analysis, traffic prediction, and fraud detection. [Graph representation Learning](https://www.cs.mcgill.ca/~wlh/grl_book/) aims to build and train models for graph datasets to be used for a variety of ML tasks.
+
+This example demonstrate a simple implementation of a [Graph Neural Network](https://arxiv.org/pdf/1901.00596.pdf) (GNN) model. The model is used for a node prediction task on the [Cora dataset](https://relational.fit.cvut.cz/dataset/CORA) to predict the subject of a paper given its words and citations network.
+
+Note that, we implement a Graph Convolution Layer from scratch to provide better understanding of how they work. However, there is a number of specialized TensorFlow-based libraries that provide rich GNN APIs, such as [Spectral](https://graphneural.network/), [StellarGraph](https://stellargraph.readthedocs.io/en/stable/README.html), and [GraphNets](https://github.com/deepmind/graph_nets).
